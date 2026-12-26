@@ -2,7 +2,11 @@
 
 Companion to the [integer-boundary conformance lab](../README.md). This audit checks what happens when nanosecond-resolution timezone-aware timestamps travel through actual Parquet writer-reader pairs. It separates instant fidelity, unit fidelity and timezone-label fidelity: a pipeline may preserve a timestamp's approximate instant while discarding nanoseconds or normalizing the display timezone by design.
 
-## Results
+## Current-version follow-up
+
+[DuckDB 2.0.1 version comparison](duckdb-version-comparison/README.md) repeats the same fixture and matrix with only DuckDB updated. All 4,288/4,288 reader values now preserve exact UTC instants; all 882 historical quantizations disappear. Timezone-label retention remains 52/80 paths. The precision loss below describes 1.3.2 only, not the tested current 2.0.1 release. Both comparison environments reproduced exactly on Mac.
+
+## Historical results (DuckDB 1.3.2)
 
 Five IANA reference zones (America/New_York, Europe/London, Australia/Lord_Howe, Asia/Kathmandu, UTC), 268 fixture rows including five nulls; all six known 2024 DST transition instants were independently detected in pinned tzdata. Source rows include negative epochs, nanosecond residues, spring-forward gaps and repeated fall-back hours, including a half-hour DST shift. All are constructed calendar fixtures; no personal or production timestamps.
 

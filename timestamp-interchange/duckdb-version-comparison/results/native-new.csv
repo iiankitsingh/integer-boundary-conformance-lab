@@ -1,0 +1,19 @@
+duckdb,zone,session,source,sql_type,rows,exact,distinct,first_rendered
+2.0.1,America/New_York,UTC,arrow,TIMESTAMPTZ_NS,64,64,63,2024-03-10 06:00:00+00
+2.0.1,America/New_York,UTC,parquet,TIMESTAMPTZ_NS,64,64,63,2024-03-10 06:00:00+00
+2.0.1,America/New_York,America/New_York,arrow,TIMESTAMPTZ_NS,64,64,63,2024-03-10 01:00:00-05
+2.0.1,America/New_York,America/New_York,parquet,TIMESTAMPTZ_NS,64,64,63,2024-03-10 01:00:00-05
+2.0.1,Europe/London,UTC,arrow,TIMESTAMPTZ_NS,64,64,63,2024-03-31 00:00:00+00
+2.0.1,Europe/London,UTC,parquet,TIMESTAMPTZ_NS,64,64,63,2024-03-31 00:00:00+00
+2.0.1,Europe/London,Europe/London,arrow,TIMESTAMPTZ_NS,64,64,63,2024-03-31 00:00:00+00
+2.0.1,Europe/London,Europe/London,parquet,TIMESTAMPTZ_NS,64,64,63,2024-03-31 00:00:00+00
+2.0.1,Australia/Lord_Howe,UTC,arrow,TIMESTAMPTZ_NS,64,64,63,2024-04-06 14:00:00+00
+2.0.1,Australia/Lord_Howe,UTC,parquet,TIMESTAMPTZ_NS,64,64,63,2024-04-06 14:00:00+00
+2.0.1,Australia/Lord_Howe,Australia/Lord_Howe,arrow,TIMESTAMPTZ_NS,64,64,63,2024-04-07 01:00:00+11
+2.0.1,Australia/Lord_Howe,Australia/Lord_Howe,parquet,TIMESTAMPTZ_NS,64,64,63,2024-04-07 01:00:00+11
+2.0.1,Asia/Kathmandu,UTC,arrow,TIMESTAMPTZ_NS,38,38,37,1969-12-31 22:59:59+00
+2.0.1,Asia/Kathmandu,UTC,parquet,TIMESTAMPTZ_NS,38,38,37,1969-12-31 22:59:59+00
+2.0.1,Asia/Kathmandu,Asia/Kathmandu,arrow,TIMESTAMPTZ_NS,38,38,37,1970-01-01 04:29:59+05:30
+2.0.1,Asia/Kathmandu,Asia/Kathmandu,parquet,TIMESTAMPTZ_NS,38,38,37,1970-01-01 04:29:59+05:30
+2.0.1,UTC,UTC,arrow,TIMESTAMPTZ_NS,38,38,37,1969-12-31 22:59:59+00
+2.0.1,UTC,UTC,parquet,TIMESTAMPTZ_NS,38,38,37,1969-12-31 22:59:59+00

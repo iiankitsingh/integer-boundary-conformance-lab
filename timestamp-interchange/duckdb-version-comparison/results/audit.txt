@@ -1,0 +1,1 @@
+268 fixture rows (including 5 nulls), 18 fold=1 rows; 1072 writer cells and 4288 independently re-executed reader values; 80 matrix rows and 25 controls validated; distinct nonnull Arrow→DuckDB instants 263→263 (within-zone counts).

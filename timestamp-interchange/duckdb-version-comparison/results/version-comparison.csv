@@ -1,0 +1,17 @@
+writer,reader,rows,old_exact,new_exact,old_max_ns,new_max_ns,zones_label_preserved
+arrow,arrow,268,268,268,0,0,5
+arrow,duckdb,268,142,268,999,0,1
+arrow,pandas,268,268,268,0,0,5
+arrow,polars,268,268,268,0,0,5
+duckdb,arrow,268,142,268,999,0,1
+duckdb,duckdb,268,142,268,999,0,1
+duckdb,pandas,268,142,268,999,0,1
+duckdb,polars,268,142,268,999,0,1
+pandas,arrow,268,268,268,0,0,5
+pandas,duckdb,268,142,268,999,0,1
+pandas,pandas,268,268,268,0,0,5
+pandas,polars,268,268,268,0,0,5
+polars,arrow,268,268,268,0,0,5
+polars,duckdb,268,142,268,999,0,1
+polars,pandas,268,268,268,0,0,5
+polars,polars,268,268,268,0,0,5

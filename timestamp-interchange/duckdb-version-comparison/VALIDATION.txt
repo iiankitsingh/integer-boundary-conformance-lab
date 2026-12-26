@@ -1,0 +1,1 @@
+Python 3.12.16; DuckDB old1.3.2/new2.0.1; 6 tests passed on new; legacy fixture and tz hashes identical; 1072 writer checks, 4288 independent reader checks, 18 native type/session comparisons per release; 16 aggregate pair rows; all outputs byte identical across replay.

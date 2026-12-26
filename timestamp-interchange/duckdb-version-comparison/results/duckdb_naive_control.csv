@@ -1,0 +1,6 @@
+zone,rows,exact,unit,tz
+America/New_York,64,64,ns,
+Europe/London,64,64,ns,
+Australia/Lord_Howe,64,64,ns,
+Asia/Kathmandu,38,38,ns,
+UTC,38,38,ns,
