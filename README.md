@@ -81,3 +81,7 @@ For a data pipeline containing identifier columns, define types at ingestion, pr
 ### Follow-up: real retail invoice arithmetic
 
 [Retail exact decimal aggregation](retail-exact-decimal-aggregation/README.md) tests 541,909 source invoice lines and 25,900 distinct groups. All 127,516 typed-engine comparisons matched exact arithmetic; binary64 produced no rounded-penny differences on this corpus while binary32 differed in four groups. Eight tests and a complete Mac replay reproduced the aggregate outputs byte-for-byte. Only aggregate results and a pinned public-source fetcher are included, not the source workbook or transaction records. No financial/accounting advice or upstream-defect claim.
+
+### Follow-up: timestamp precision and timezone interchange
+
+[Timestamp interchange audit](timestamp-interchange/README.md) checks 4,288 values across eighty actual pinned Parquet writer/reader paths and five IANA zones. All 2,412 checks outside DuckDB preserve the exact instant; the seven combinations involving DuckDB 1.3.2 quantize some aware instants to microseconds, consistent with that historical representation. Integer UTC control: 1,072/1,072 exact. Six tests and byte-identical Mac replay passed. Version-specific documented behavior, not an upstream defect or claim about current releases.

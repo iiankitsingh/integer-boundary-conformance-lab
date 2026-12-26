@@ -1,0 +1,1 @@
+Python 3.12.16 Linux x86-64, exact requirements.lock. Six tests pass; 268 fixtures (18 fold=1, 5 null), 1072 independent writer cells, 4288 independent reader cells, 80 matrix rows, 25 control paths. All eight CSV/audit results byte-identical on full replay.
