@@ -1,0 +1,4454 @@
+{
+  "mixed_cases": [
+    {
+      "actual": [
+        {
+          "type": "float",
+          "value": "-0x1.0000000000000p+63"
+        },
+        {
+          "type": "float",
+          "value": "-0x1.0000000000000p+0"
+        },
+        {
+          "type": "float",
+          "value": "0x0.0p+0"
+        },
+        {
+          "type": "float",
+          "value": "0x1.0000000000000p+63"
+        },
+        {
+          "type": "float",
+          "value": "0x0.0p+0"
+        },
+        {
+          "type": "float",
+          "value": "0x1.0000000000000p+53"
+        },
+        {
+          "type": "float",
+          "value": "0x1.0000000000000p+63"
+        },
+        {
+          "type": "float",
+          "value": "0x1.0000000000000p+64"
+        }
+      ],
+      "dtype": "Float64",
+      "engine": "pandas",
+      "equal": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "exact_count": 5,
+      "expected": [
+        "-9223372036854775808",
+        "-1",
+        "0",
+        "9223372036854775807",
+        "0",
+        "9007199254740993",
+        "9223372036854775808",
+        "18446744073709551615"
+      ],
+      "integer_type_count": 0,
+      "mode": "native",
+      "status": "executed"
+    },
+    {
+      "actual": [
+        {
+          "type": "text",
+          "value": "-9223372036854775808"
+        },
+        {
+          "type": "text",
+          "value": "-1"
+        },
+        {
+          "type": "text",
+          "value": "0"
+        },
+        {
+          "type": "text",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "text",
+          "value": "0"
+        },
+        {
+          "type": "text",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "text",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "text",
+          "value": "18446744073709551615"
+        }
+      ],
+      "dtype": "string",
+      "engine": "pandas",
+      "equal": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "exact_count": 8,
+      "expected": [
+        "-9223372036854775808",
+        "-1",
+        "0",
+        "9223372036854775807",
+        "0",
+        "9007199254740993",
+        "9223372036854775808",
+        "18446744073709551615"
+      ],
+      "integer_type_count": 0,
+      "mode": "text",
+      "status": "executed"
+    },
+    {
+      "actual": [
+        {
+          "type": "float",
+          "value": "-0x1.0000000000000p+63"
+        },
+        {
+          "type": "float",
+          "value": "-0x1.0000000000000p+0"
+        },
+        {
+          "type": "float",
+          "value": "0x0.0p+0"
+        },
+        {
+          "type": "float",
+          "value": "0x1.0000000000000p+63"
+        },
+        {
+          "type": "float",
+          "value": "0x0.0p+0"
+        },
+        {
+          "type": "float",
+          "value": "0x1.0000000000000p+53"
+        },
+        {
+          "type": "float",
+          "value": "0x1.0000000000000p+63"
+        },
+        {
+          "type": "float",
+          "value": "0x1.0000000000000p+64"
+        }
+      ],
+      "dtype": "Float64",
+      "engine": "polars",
+      "equal": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "exact_count": 5,
+      "expected": [
+        "-9223372036854775808",
+        "-1",
+        "0",
+        "9223372036854775807",
+        "0",
+        "9007199254740993",
+        "9223372036854775808",
+        "18446744073709551615"
+      ],
+      "integer_type_count": 0,
+      "mode": "native",
+      "status": "executed"
+    },
+    {
+      "actual": [
+        {
+          "type": "text",
+          "value": "-9223372036854775808"
+        },
+        {
+          "type": "text",
+          "value": "-1"
+        },
+        {
+          "type": "text",
+          "value": "0"
+        },
+        {
+          "type": "text",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "text",
+          "value": "0"
+        },
+        {
+          "type": "text",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "text",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "text",
+          "value": "18446744073709551615"
+        }
+      ],
+      "dtype": "String",
+      "engine": "polars",
+      "equal": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "exact_count": 8,
+      "expected": [
+        "-9223372036854775808",
+        "-1",
+        "0",
+        "9223372036854775807",
+        "0",
+        "9007199254740993",
+        "9223372036854775808",
+        "18446744073709551615"
+      ],
+      "integer_type_count": 0,
+      "mode": "text",
+      "status": "executed"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "-9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "-1"
+        },
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        }
+      ],
+      "dtype": "HUGEINT",
+      "engine": "duckdb",
+      "equal": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "exact_count": 8,
+      "expected": [
+        "-9223372036854775808",
+        "-1",
+        "0",
+        "9223372036854775807",
+        "0",
+        "9007199254740993",
+        "9223372036854775808",
+        "18446744073709551615"
+      ],
+      "integer_type_count": 8,
+      "mode": "native",
+      "status": "executed"
+    },
+    {
+      "actual": [
+        {
+          "type": "text",
+          "value": "-9223372036854775808"
+        },
+        {
+          "type": "text",
+          "value": "-1"
+        },
+        {
+          "type": "text",
+          "value": "0"
+        },
+        {
+          "type": "text",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "text",
+          "value": "0"
+        },
+        {
+          "type": "text",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "text",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "text",
+          "value": "18446744073709551615"
+        }
+      ],
+      "dtype": "VARCHAR",
+      "engine": "duckdb",
+      "equal": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "exact_count": 8,
+      "expected": [
+        "-9223372036854775808",
+        "-1",
+        "0",
+        "9223372036854775807",
+        "0",
+        "9007199254740993",
+        "9223372036854775808",
+        "18446744073709551615"
+      ],
+      "integer_type_count": 0,
+      "mode": "text",
+      "status": "executed"
+    },
+    {
+      "engine": "pyarrow",
+      "error_type": "ArrowInvalid",
+      "message": "Integer value 9223372036854775808 not in range: 0 to 9223372036854775807",
+      "mode": "native",
+      "status": "rejected"
+    },
+    {
+      "actual": [
+        {
+          "type": "text",
+          "value": "-9223372036854775808"
+        },
+        {
+          "type": "text",
+          "value": "-1"
+        },
+        {
+          "type": "text",
+          "value": "0"
+        },
+        {
+          "type": "text",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "text",
+          "value": "0"
+        },
+        {
+          "type": "text",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "text",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "text",
+          "value": "18446744073709551615"
+        }
+      ],
+      "dtype": "string",
+      "engine": "pyarrow",
+      "equal": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "exact_count": 8,
+      "expected": [
+        "-9223372036854775808",
+        "-1",
+        "0",
+        "9223372036854775807",
+        "0",
+        "9007199254740993",
+        "9223372036854775808",
+        "18446744073709551615"
+      ],
+      "integer_type_count": 0,
+      "mode": "text",
+      "status": "executed"
+    }
+  ],
+  "parquet_cases": [
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UInt64",
+      "reader": "pandas",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pandas"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UInt64",
+      "reader": "polars",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pandas"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UBIGINT",
+      "reader": "duckdb",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pandas"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "uint64",
+      "reader": "pyarrow",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pandas"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UInt64",
+      "reader": "pandas",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "polars"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UInt64",
+      "reader": "polars",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "polars"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UBIGINT",
+      "reader": "duckdb",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "polars"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "uint64",
+      "reader": "pyarrow",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "polars"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UInt64",
+      "reader": "pandas",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "duckdb"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UInt64",
+      "reader": "polars",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "duckdb"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UBIGINT",
+      "reader": "duckdb",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "duckdb"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "uint64",
+      "reader": "pyarrow",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "duckdb"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UInt64",
+      "reader": "pandas",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pyarrow"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UInt64",
+      "reader": "polars",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pyarrow"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "UBIGINT",
+      "reader": "duckdb",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pyarrow"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        }
+      ],
+      "fixture": "nonnull",
+      "read_type": "uint64",
+      "reader": "pyarrow",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pyarrow"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UInt64",
+      "reader": "pandas",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pandas"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UInt64",
+      "reader": "polars",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pandas"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UBIGINT",
+      "reader": "duckdb",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pandas"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "uint64",
+      "reader": "pyarrow",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pandas"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UInt64",
+      "reader": "pandas",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "polars"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UInt64",
+      "reader": "polars",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "polars"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UBIGINT",
+      "reader": "duckdb",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "polars"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "uint64",
+      "reader": "pyarrow",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "polars"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UInt64",
+      "reader": "pandas",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "duckdb"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UInt64",
+      "reader": "polars",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "duckdb"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UBIGINT",
+      "reader": "duckdb",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "duckdb"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "uint64",
+      "reader": "pyarrow",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "duckdb"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UInt64",
+      "reader": "pandas",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pyarrow"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UInt64",
+      "reader": "polars",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pyarrow"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "UBIGINT",
+      "reader": "duckdb",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pyarrow"
+    },
+    {
+      "actual": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "expected": [
+        {
+          "type": "int",
+          "value": "0"
+        },
+        {
+          "type": "int",
+          "value": "1"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740991"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740992"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740993"
+        },
+        {
+          "type": "int",
+          "value": "9007199254740994"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775807"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775809"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551614"
+        },
+        {
+          "type": "int",
+          "value": "18446744073709551615"
+        },
+        {
+          "type": "int",
+          "value": "9223372036854775808"
+        },
+        null,
+        null
+      ],
+      "fixture": "nullable",
+      "read_type": "uint64",
+      "reader": "pyarrow",
+      "row_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "pass",
+      "stored_type": "uint64",
+      "writer": "pyarrow"
+    }
+  ],
+  "versions": {
+    "duckdb": "1.3.2",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "polars": "1.31.0",
+    "pyarrow": "19.0.1"
+  }
+}

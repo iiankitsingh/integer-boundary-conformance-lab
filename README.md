@@ -5,6 +5,7 @@
 
 ### Follow-up research
 
+- [Unsigned interoperability](unsigned-interoperability/README.md): 32 cross-engine uint64 Parquet round trips and eight mixed-schema cases, including exact coercion checks.
 - [Exact identifier joins](exact-id-joins/README.md): 75 actual cross-engine join cases; explicitly typed integers preserve row-pair identity, while deliberate binary64 conversion can add false matches.
 
 ### Research question

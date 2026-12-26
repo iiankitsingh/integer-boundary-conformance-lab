@@ -1,0 +1,4 @@
+Parent commit 9932ba309ab59d8f5c25be7094fe3c52bc55ddb1; synthetic inputs only; parent exact pinned packages.
+32/32 writer-reader Parquet cases preserve full uint64 logical type and row identities. Eight mixed schema cases recorded, including explicit Arrow rejection.
+Independent literal decimal and exact binary-ratio audit verified all cases. Seven tests passed, two full result generations byte-identical.
+No real data, external distribution beyond existing repository, or new license.

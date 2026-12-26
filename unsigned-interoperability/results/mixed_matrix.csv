@@ -1,0 +1,9 @@
+engine,mode,status,dtype,exact_count,integer_type_count,expected_count
+pandas,native,executed,Float64,5,0,8
+pandas,text,executed,string,8,0,8
+polars,native,executed,Float64,5,0,8
+polars,text,executed,String,8,0,8
+duckdb,native,executed,HUGEINT,8,8,8
+duckdb,text,executed,VARCHAR,8,0,8
+pyarrow,native,rejected,,,,8
+pyarrow,text,executed,string,8,0,8
