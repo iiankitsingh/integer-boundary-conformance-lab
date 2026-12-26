@@ -3,6 +3,10 @@
 
 **Portfolio research artifact for Ankit Singh.** Original synthetic fixtures, prepared with automated development assistance. This is a small engineering conformance study, not a published academic result, a performance benchmark, or a claim of a novel library defect.
 
+### Follow-up research
+
+- [Exact identifier joins](exact-id-joins/README.md): 75 actual cross-engine join cases; explicitly typed integers preserve row-pair identity, while deliberate binary64 conversion can add false matches.
+
 ### Research question
 
 Can explicitly typed signed 64-bit integers survive common tabular operations and file boundaries without silent changes to their values or identity? What changes if a pipeline converts the same class of keys to floating point? Such mistakes matter when an identifier is used for a join, a duplicate check or group counts, even though it is not a quantity that needs arithmetic.

@@ -1,0 +1,4 @@
+Original synthetic fixtures only; dependencies pinned by parent's requirements.lock (tested identical versions).
+75/75 actual engine cases matched declared representation/null policy. Independent group-product oracle confirmed every actual row-ID pair and type.
+Seven tests passed, including exhaustive 1,024 duplicate/null/near-boundary small cases and typed cross-engine joins. Two complete runs produced byte-identical result files.
+No new defect claim, external data, or new license.
