@@ -1,0 +1,9 @@
+method,max_abs_amount_error,cent_diffs,half_cent_diffs,near_half_cent_diffs,signed_delta_pence,total_abs_delta_pence,max_abs_delta_pence
+float32_numpy_reverse,0.00625,4,0,0,0,4,1
+float32_numpy_sum,0.00625,4,0,0,0,4,1
+float64_fsum,5.82076609134674072265625E-12,0,0,0,0,0,0
+float64_iter_abs_ascending,2.726668147704601287841796875E-11,0,0,0,0,0,0
+float64_iter_abs_descending,8.5405461542797088623046875E-11,0,0,0,0,0,0
+float64_iter_reverse,3.094097943642139434814453125E-11,0,0,0,0,0,0
+float64_iter_source,6.36827887002468109130859375E-11,0,0,0,0,0,0
+float64_numpy_sum,5.82076609134674072265625E-12,0,0,0,0,0,0

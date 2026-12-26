@@ -77,3 +77,7 @@ For a data pipeline containing identifier columns, define types at ingestion, pr
 - [NumPy scalar types, 2.2](https://numpy.org/doc/2.2/reference/arrays.scalars.html): fixed-width numeric scalar types.
 - [Python floating-point representation](https://docs.python.org/3/tutorial/floatingpoint.html): binary fractions and 53-bit precision.
 - [DuckDB numeric data types](https://duckdb.org/docs/stable/sql/data_types/numeric): signed integer schema types.
+
+### Follow-up: real retail invoice arithmetic
+
+[Retail exact decimal aggregation](retail-exact-decimal-aggregation/README.md) tests 541,909 source invoice lines and 25,900 distinct groups. All 127,516 typed-engine comparisons matched exact arithmetic; binary64 produced no rounded-penny differences on this corpus while binary32 differed in four groups. Eight tests and a complete Mac replay reproduced the aggregate outputs byte-for-byte. Only aggregate results and a pinned public-source fetcher are included, not the source workbook or transaction records. No financial/accounting advice or upstream-defect claim.

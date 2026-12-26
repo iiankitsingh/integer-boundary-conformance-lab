@@ -1,0 +1,135 @@
+{
+  "decimal_group_oracle_checks": 25900,
+  "decimal_line_rounding_checks": 541909,
+  "engine_checks": {
+    "numpy_int64": 25404,
+    "pandas_int64": 25404,
+    "pyarrow_decimal_cents": 25404,
+    "pyarrow_decimal_raw": 25900,
+    "sqlite_int64": 25404
+  },
+  "exact_invoice_rounded_total_pence": 974774793,
+  "exact_scaled_total": "9747747933999999975832209",
+  "float_order_groups": {
+    "float32_order_amount_diff": 7845,
+    "float32_order_cent_diff": 0,
+    "float64_iter_any_amount_diff": 14535,
+    "float64_iter_any_cent_diff": 0
+  },
+  "floating": {
+    "float32_numpy_reverse": {
+      "cent_diffs": 4,
+      "half_cent_diffs": 0,
+      "max_abs_amount_error": "0.00625",
+      "max_abs_delta_pence": 1,
+      "near_half_cent_diffs": 0,
+      "signed_delta_pence": 0,
+      "total_abs_delta_pence": 4
+    },
+    "float32_numpy_sum": {
+      "cent_diffs": 4,
+      "half_cent_diffs": 0,
+      "max_abs_amount_error": "0.00625",
+      "max_abs_delta_pence": 1,
+      "near_half_cent_diffs": 0,
+      "signed_delta_pence": 0,
+      "total_abs_delta_pence": 4
+    },
+    "float64_fsum": {
+      "cent_diffs": 0,
+      "half_cent_diffs": 0,
+      "max_abs_amount_error": "5.82076609134674072265625E-12",
+      "max_abs_delta_pence": 0,
+      "near_half_cent_diffs": 0,
+      "signed_delta_pence": 0,
+      "total_abs_delta_pence": 0
+    },
+    "float64_iter_abs_ascending": {
+      "cent_diffs": 0,
+      "half_cent_diffs": 0,
+      "max_abs_amount_error": "2.726668147704601287841796875E-11",
+      "max_abs_delta_pence": 0,
+      "near_half_cent_diffs": 0,
+      "signed_delta_pence": 0,
+      "total_abs_delta_pence": 0
+    },
+    "float64_iter_abs_descending": {
+      "cent_diffs": 0,
+      "half_cent_diffs": 0,
+      "max_abs_amount_error": "8.5405461542797088623046875E-11",
+      "max_abs_delta_pence": 0,
+      "near_half_cent_diffs": 0,
+      "signed_delta_pence": 0,
+      "total_abs_delta_pence": 0
+    },
+    "float64_iter_reverse": {
+      "cent_diffs": 0,
+      "half_cent_diffs": 0,
+      "max_abs_amount_error": "3.094097943642139434814453125E-11",
+      "max_abs_delta_pence": 0,
+      "near_half_cent_diffs": 0,
+      "signed_delta_pence": 0,
+      "total_abs_delta_pence": 0
+    },
+    "float64_iter_source": {
+      "cent_diffs": 0,
+      "half_cent_diffs": 0,
+      "max_abs_amount_error": "6.36827887002468109130859375E-11",
+      "max_abs_delta_pence": 0,
+      "near_half_cent_diffs": 0,
+      "signed_delta_pence": 0,
+      "total_abs_delta_pence": 0
+    },
+    "float64_numpy_sum": {
+      "cent_diffs": 0,
+      "half_cent_diffs": 0,
+      "max_abs_amount_error": "5.82076609134674072265625E-12",
+      "max_abs_delta_pence": 0,
+      "near_half_cent_diffs": 0,
+      "signed_delta_pence": 0,
+      "total_abs_delta_pence": 0
+    }
+  },
+  "half_cent_invoice_totals": 0,
+  "half_cent_line_products": 0,
+  "invoice_groups": 25900,
+  "near_half_cent_invoice_totals": 0,
+  "negative_prices": 2,
+  "negative_quantities": 10624,
+  "price_scale": 18,
+  "rounding": {
+    "invoice_half_away": {
+      "changed": 0,
+      "groups": 25900,
+      "max_abs_delta_pence": 0,
+      "signed_delta_pence": 0,
+      "total_absolute_delta_pence": 0
+    },
+    "line_half_even": {
+      "changed": 0,
+      "groups": 25900,
+      "max_abs_delta_pence": 0,
+      "signed_delta_pence": 0,
+      "total_absolute_delta_pence": 0
+    },
+    "unit_half_even": {
+      "changed": 0,
+      "groups": 25900,
+      "max_abs_delta_pence": 0,
+      "signed_delta_pence": 0,
+      "total_absolute_delta_pence": 0
+    }
+  },
+  "source_readback_checks": 541909,
+  "source_rows": 541909,
+  "strict_cent_groups": 25404,
+  "strict_cent_rows": 490735,
+  "versions": {
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "pandas": "2.2.3",
+    "pyarrow": "25.0.1",
+    "sqlite": "3.55.0"
+  },
+  "zero_prices": 2515
+}
