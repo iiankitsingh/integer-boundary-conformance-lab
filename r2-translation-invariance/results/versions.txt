@@ -1,0 +1,4 @@
+Python 3.12.16
+NumPy 2.3.5
+scikit-learn 1.8.0
+seed 2026122608
