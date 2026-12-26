@@ -27,6 +27,8 @@ python study.py
 python -m unittest -v test_study.py
 ```
 
+The base matrix uses literal Polars file reads for the exact files written by each engine, including temporary folders with spaces or brackets. A regression test exercises all typed and cross-reader cases in a bracketed temporary folder. This does not change the fixed fixtures or original numerical results.
+
 On Windows, use equivalent activation and environment variable syntax. The supplied run is Mac-only, and other platforms may have different wheel availability. Installation requires access to the Python package index; after installation the study runs locally with no network-dependent inputs. The DuckDB session limits execution to one thread. These are resource limits, not performance measurements.
 
 ### Method

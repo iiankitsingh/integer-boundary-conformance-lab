@@ -1,5 +1,8 @@
 import collections
 import unittest
+import tempfile
+from pathlib import Path
+from unittest.mock import patch
 import study
 
 class StudyTests(unittest.TestCase):
@@ -34,6 +37,19 @@ class StudyTests(unittest.TestCase):
         for r in rows:
             self.assertEqual(r["actual"],r["expected"],r)
             self.assertEqual(r["storage_type"],"int64")
+    def test_exact_files_in_literal_bracketed_temp_directory(self):
+        # Ordinary literal folder names must not become CSV/Parquet glob paths.
+        with tempfile.TemporaryDirectory() as temp:
+            directory=Path(temp)/"research [files]"
+            directory.mkdir()
+            with patch.object(study.tempfile,"tempdir",str(directory)):
+                rows=study.run_matrix()
+                cross=study.interoperability()
+            self.assertEqual(collections.Counter(r["status"] for r in rows),{"PASS":41,"NOT_APPLICABLE":7})
+            self.assertEqual(collections.Counter(r["status"] for r in cross),{"PASS":18})
+            for r in rows+cross:
+                if r["status"]=="PASS":
+                    self.assertEqual(r["actual"],r["expected"],r)
     def test_float_negative_control(self):
         result=study.float_control()
         explicit=result["explicit_binary64"]

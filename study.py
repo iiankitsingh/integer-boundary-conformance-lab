@@ -71,10 +71,11 @@ def polars_ops(values,directory):
     yield "dedup",df.unique("value").sort("value",nulls_last=True)["value"].to_list(),str(df.schema["value"])
     yield "group_count",df.group_by("value").len().sort("value",nulls_last=True).rows(),str(df.schema["value"])
     csv_path=directory/"pl.csv";df.write_csv(csv_path,null_value="NULL")
-    out=pl.read_csv(csv_path,schema_overrides={"value":pl.Int64},null_values="NULL")
+    # Each writer produced one known file; do not interpret directory names as globs.
+    out=pl.read_csv(csv_path,schema_overrides={"value":pl.Int64},null_values="NULL",glob=False)
     yield "csv",out["value"].to_list(),str(out.schema["value"])
     df.write_parquet(directory/"pl.parquet")
-    out=pl.read_parquet(directory/"pl.parquet")
+    out=pl.read_parquet(directory/"pl.parquet",glob=False)
     yield "parquet",out["value"].to_list(),str(out.schema["value"])
 
 def duckdb_ops(values,directory):
@@ -174,7 +175,7 @@ def interoperability():
                             loaded=pd.read_parquet(path,engine="pyarrow",dtype_backend="numpy_nullable").sort_values("row_id")
                             actual=normal(loaded.value.tolist()); dtype=str(loaded.value.dtype)
                         elif reader=="polars":
-                            loaded=pl.read_parquet(path).sort("row_id")
+                            loaded=pl.read_parquet(path,glob=False).sort("row_id")
                             actual=loaded["value"].to_list();dtype=str(loaded.schema["value"])
                         else:
                             cur=conn.execute("select value from read_parquet(?) order by row_id",[str(path)])
