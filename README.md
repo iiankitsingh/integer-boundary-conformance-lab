@@ -85,3 +85,7 @@ For a data pipeline containing identifier columns, define types at ingestion, pr
 ### Follow-up: timestamp precision and timezone interchange
 
 [Timestamp interchange audit](timestamp-interchange/README.md) checks 4,288 values across eighty actual pinned Parquet writer/reader paths and five IANA zones. All 2,412 checks outside DuckDB preserve the exact instant; the seven combinations involving DuckDB 1.3.2 quantize some aware instants to microseconds, consistent with that historical representation. Integer UTC control: 1,072/1,072 exact. Six tests and byte-identical Mac replay passed. Version-specific documented behavior, not an upstream defect. [DuckDB 2.0.1 follow-up](timestamp-interchange/duckdb-version-comparison/README.md): all 4,288 reader checks exact, all 882 older quantizations eliminated; label preservation remains a separate concern. Six tests and complete Mac replay passed.
+
+### Follow-up: variance translation and order sensitivity
+
+[Variance offset conformance](variance-offset-conformance/README.md) verifies 8,640 actual engine calculations against an exact represented-input rational oracle. On the frozen synthetic stress fixtures, known-offset exact centering eliminated all threshold exceedances. Six tests and independent Mac audit passed with minor platform-dependent raw threshold differences documented. This is version-specific numerical evidence, not a general engine ranking or production recommendation.

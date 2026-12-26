@@ -1,0 +1,7 @@
+Python 3.12.16.
+6 tests passed.
+Audit PASS: 8,640 exact represented-input variance rows; 60 aggregate summaries; 2,880 order groups and 1,440 Arrow chunk comparisons.
+Two complete runs byte-identical:
+results.csv: OK
+summary.csv: OK
+order_chunk_summary.csv: OK
