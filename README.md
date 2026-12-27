@@ -110,3 +110,7 @@ For a data pipeline containing identifier columns, define types at ingestion, pr
 ### Follow-up: signed integer reduction overflow
 
 [Signed-int64 aggregate conformance](signed-sum-overflow/README.md) checks 976 scalar/grouped synthetic cases across the five pinned engines. Native numeric checks returned 288 exact and 136 signed modular results; explicit widening returned 424/424 exact. Empty/all-null conventions and NumPy-null non-applicable cases are separate. Eight tests, an independent Decimal/modular oracle and byte-identical cloud replay passed. Version-specific documented/observed numerical behavior; no new defect or performance claim.
+
+### Follow-up: null/NaN Parquet interchange
+
+[Null and present NaN interchange audit](null-nan-interchange/README.md) compares 120 end-to-end Parquet writer/read/rewrite paths across two DuckDB releases (800 tagged row paths). Default pandas NumPy-backed reads collapse null and NaN in memory; Arrow-backed paths preserve the distinction. DuckDB 2.0.1 eliminates all 16 observed old-version signed-zero changes on these fixtures. Six tests, two exact replays per environment and independent aggregate verification. Synthetic version-specific conformance only.
