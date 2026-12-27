@@ -1,0 +1,977 @@
+operation,engine,path,order,fixture,rows,nonnull,expected_math_sum,fits_int64,status,actual_kind,actual_value,actual_type,exception,classification
+scalar,numpy,native,supplied,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,numpy,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,numpy,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,numpy,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,numpy,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,numpy,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,numpy,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,numpy,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,numpy,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,numpy,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,numpy,native,supplied,mixed_null,3,2,9223372036854775808,0,unsupported,,,,,unsupported
+scalar,numpy,native,supplied,null_cancel,4,3,-9223372036854775808,1,unsupported,,,,,unsupported
+scalar,numpy,native,supplied,all_null,2,0,,,unsupported,,,,,unsupported
+scalar,numpy,native,supplied,empty,0,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+scalar,numpy,native,reverse,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,numpy,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,numpy,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,numpy,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,numpy,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,numpy,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,numpy,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,numpy,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,numpy,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,numpy,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,numpy,native,reverse,mixed_null,3,2,9223372036854775808,0,unsupported,,,,,unsupported
+scalar,numpy,native,reverse,null_cancel,4,3,-9223372036854775808,1,unsupported,,,,,unsupported
+scalar,numpy,native,reverse,all_null,2,0,,,unsupported,,,,,unsupported
+scalar,numpy,native,reverse,empty,0,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+scalar,numpy,native,ascending,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,numpy,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,numpy,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,numpy,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,numpy,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,numpy,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,numpy,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,numpy,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,numpy,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,numpy,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,numpy,native,ascending,mixed_null,3,2,9223372036854775808,0,unsupported,,,,,unsupported
+scalar,numpy,native,ascending,null_cancel,4,3,-9223372036854775808,1,unsupported,,,,,unsupported
+scalar,numpy,native,ascending,all_null,2,0,,,unsupported,,,,,unsupported
+scalar,numpy,native,ascending,empty,0,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+scalar,numpy,native,descending,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,numpy,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,numpy,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,numpy,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,numpy,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,numpy,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,numpy,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,numpy,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,numpy,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,numpy,native,descending,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,numpy,native,descending,mixed_null,3,2,9223372036854775808,0,unsupported,,,,,unsupported
+scalar,numpy,native,descending,null_cancel,4,3,-9223372036854775808,1,unsupported,,,,,unsupported
+scalar,numpy,native,descending,all_null,2,0,,,unsupported,,,,,unsupported
+scalar,numpy,native,descending,empty,0,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+scalar,numpy,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,int,,exact
+scalar,numpy,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,numpy,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,int,,exact
+scalar,numpy,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,int,,exact
+scalar,numpy,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,int,,exact
+scalar,numpy,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,numpy,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,int,,exact
+scalar,numpy,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,supplied,all_null,2,0,,,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,supplied,empty,0,0,,,ok,integer,0,int,,empty_or_all_null_zero
+scalar,numpy,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,int,,exact
+scalar,numpy,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,numpy,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,int,,exact
+scalar,numpy,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,int,,exact
+scalar,numpy,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,int,,exact
+scalar,numpy,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,numpy,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,int,,exact
+scalar,numpy,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,reverse,all_null,2,0,,,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,reverse,empty,0,0,,,ok,integer,0,int,,empty_or_all_null_zero
+scalar,numpy,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,int,,exact
+scalar,numpy,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,numpy,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,int,,exact
+scalar,numpy,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,int,,exact
+scalar,numpy,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,int,,exact
+scalar,numpy,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,numpy,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,int,,exact
+scalar,numpy,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,ascending,all_null,2,0,,,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,ascending,empty,0,0,,,ok,integer,0,int,,empty_or_all_null_zero
+scalar,numpy,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,int,,exact
+scalar,numpy,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,numpy,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,int,,exact
+scalar,numpy,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,int,,exact
+scalar,numpy,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,int,,exact
+scalar,numpy,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,numpy,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,numpy,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,int,,exact
+scalar,numpy,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,descending,all_null,2,0,,,unsupported,,,,,unsupported
+scalar,numpy,explicit_wide,descending,empty,0,0,,,ok,integer,0,int,,empty_or_all_null_zero
+scalar,pandas,native,supplied,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,pandas,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pandas,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pandas,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,pandas,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,pandas,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,pandas,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pandas,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,pandas,native,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pandas,native,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,supplied,all_null,2,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+scalar,pandas,native,supplied,empty,0,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+grouped,pandas,native,supplied,ordinary,3,3,10,1,ok,integer,10,Int64,,exact
+grouped,pandas,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,pandas,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,pandas,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64,,wrapped_int64
+grouped,pandas,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64,,wrapped_int64
+grouped,pandas,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64,,wrapped_int64
+grouped,pandas,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,pandas,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,Int64,,exact
+grouped,pandas,native,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,pandas,native,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,supplied,all_null,2,0,,,ok,integer,0,Int64,,empty_or_all_null_zero
+scalar,pandas,native,reverse,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,pandas,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pandas,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pandas,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,pandas,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,pandas,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,pandas,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pandas,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,pandas,native,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pandas,native,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,reverse,all_null,2,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+scalar,pandas,native,reverse,empty,0,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+grouped,pandas,native,reverse,ordinary,3,3,10,1,ok,integer,10,Int64,,exact
+grouped,pandas,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,pandas,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,pandas,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64,,wrapped_int64
+grouped,pandas,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64,,wrapped_int64
+grouped,pandas,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64,,wrapped_int64
+grouped,pandas,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,pandas,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,Int64,,exact
+grouped,pandas,native,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,pandas,native,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,reverse,all_null,2,0,,,ok,integer,0,Int64,,empty_or_all_null_zero
+scalar,pandas,native,ascending,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,pandas,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pandas,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pandas,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,pandas,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,pandas,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,pandas,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pandas,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,pandas,native,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pandas,native,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,ascending,all_null,2,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+scalar,pandas,native,ascending,empty,0,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+grouped,pandas,native,ascending,ordinary,3,3,10,1,ok,integer,10,Int64,,exact
+grouped,pandas,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,pandas,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,pandas,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64,,wrapped_int64
+grouped,pandas,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64,,wrapped_int64
+grouped,pandas,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64,,wrapped_int64
+grouped,pandas,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,pandas,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,Int64,,exact
+grouped,pandas,native,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,pandas,native,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,ascending,all_null,2,0,,,ok,integer,0,Int64,,empty_or_all_null_zero
+scalar,pandas,native,descending,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,pandas,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pandas,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pandas,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,pandas,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,pandas,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,pandas,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pandas,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,descending,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,pandas,native,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pandas,native,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pandas,native,descending,all_null,2,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+scalar,pandas,native,descending,empty,0,0,,,ok,integer,0,int64,,empty_or_all_null_zero
+grouped,pandas,native,descending,ordinary,3,3,10,1,ok,integer,10,Int64,,exact
+grouped,pandas,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,pandas,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,pandas,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64,,wrapped_int64
+grouped,pandas,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64,,wrapped_int64
+grouped,pandas,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64,,wrapped_int64
+grouped,pandas,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,pandas,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,descending,cancel_wide,5,5,0,1,ok,integer,0,Int64,,exact
+grouped,pandas,native,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,pandas,native,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,pandas,native,descending,all_null,2,0,,,ok,integer,0,Int64,,empty_or_all_null_zero
+scalar,pandas,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,int,,exact
+scalar,pandas,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,pandas,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,int,,exact
+scalar,pandas,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,int,,exact
+scalar,pandas,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,int,,exact
+scalar,pandas,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,pandas,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,int,,exact
+scalar,pandas,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,supplied,all_null,2,0,,,ok,integer,0,int,,empty_or_all_null_zero
+scalar,pandas,explicit_wide,supplied,empty,0,0,,,ok,integer,0,int,,empty_or_all_null_zero
+grouped,pandas,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,object,,exact
+grouped,pandas,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,object,,exact
+grouped,pandas,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,object,,exact
+grouped,pandas,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,object,,exact
+grouped,pandas,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,object,,exact
+grouped,pandas,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,object,,exact
+grouped,pandas,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,object,,exact
+grouped,pandas,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,supplied,all_null,2,0,,,ok,integer,0,object,,empty_or_all_null_zero
+scalar,pandas,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,int,,exact
+scalar,pandas,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,pandas,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,int,,exact
+scalar,pandas,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,int,,exact
+scalar,pandas,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,int,,exact
+scalar,pandas,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,pandas,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,int,,exact
+scalar,pandas,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,reverse,all_null,2,0,,,ok,integer,0,int,,empty_or_all_null_zero
+scalar,pandas,explicit_wide,reverse,empty,0,0,,,ok,integer,0,int,,empty_or_all_null_zero
+grouped,pandas,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,object,,exact
+grouped,pandas,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,object,,exact
+grouped,pandas,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,object,,exact
+grouped,pandas,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,object,,exact
+grouped,pandas,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,object,,exact
+grouped,pandas,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,object,,exact
+grouped,pandas,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,object,,exact
+grouped,pandas,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,reverse,all_null,2,0,,,ok,integer,0,object,,empty_or_all_null_zero
+scalar,pandas,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,int,,exact
+scalar,pandas,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,pandas,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,int,,exact
+scalar,pandas,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,int,,exact
+scalar,pandas,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,int,,exact
+scalar,pandas,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,pandas,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,int,,exact
+scalar,pandas,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,ascending,all_null,2,0,,,ok,integer,0,int,,empty_or_all_null_zero
+scalar,pandas,explicit_wide,ascending,empty,0,0,,,ok,integer,0,int,,empty_or_all_null_zero
+grouped,pandas,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,object,,exact
+grouped,pandas,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,object,,exact
+grouped,pandas,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,object,,exact
+grouped,pandas,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,object,,exact
+grouped,pandas,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,object,,exact
+grouped,pandas,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,object,,exact
+grouped,pandas,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,object,,exact
+grouped,pandas,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,ascending,all_null,2,0,,,ok,integer,0,object,,empty_or_all_null_zero
+scalar,pandas,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,int,,exact
+scalar,pandas,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,pandas,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,int,,exact
+scalar,pandas,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,int,,exact
+scalar,pandas,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,int,,exact
+scalar,pandas,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int,,exact
+scalar,pandas,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,int,,exact
+scalar,pandas,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int,,exact
+scalar,pandas,explicit_wide,descending,all_null,2,0,,,ok,integer,0,int,,empty_or_all_null_zero
+scalar,pandas,explicit_wide,descending,empty,0,0,,,ok,integer,0,int,,empty_or_all_null_zero
+grouped,pandas,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,object,,exact
+grouped,pandas,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,object,,exact
+grouped,pandas,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,object,,exact
+grouped,pandas,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,object,,exact
+grouped,pandas,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,object,,exact
+grouped,pandas,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,object,,exact
+grouped,pandas,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,object,,exact
+grouped,pandas,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,object,,exact
+grouped,pandas,explicit_wide,descending,all_null,2,0,,,ok,integer,0,object,,empty_or_all_null_zero
+scalar,polars,native,supplied,ordinary,3,3,10,1,ok,integer,10,Int64 input; int scalar,,exact
+scalar,polars,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64 input; int scalar,,exact
+scalar,polars,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64 input; int scalar,,exact
+scalar,polars,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,Int64 input; int scalar,,exact
+scalar,polars,native,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,supplied,all_null,2,0,,,ok,integer,0,Int64 input; int scalar,,empty_or_all_null_zero
+scalar,polars,native,supplied,empty,0,0,,,ok,integer,0,Int64 input; int scalar,,empty_or_all_null_zero
+grouped,polars,native,supplied,ordinary,3,3,10,1,ok,integer,10,Int64,,exact
+grouped,polars,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,polars,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,polars,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64,,wrapped_int64
+grouped,polars,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64,,wrapped_int64
+grouped,polars,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64,,wrapped_int64
+grouped,polars,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,polars,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,Int64,,exact
+grouped,polars,native,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,polars,native,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,supplied,all_null,2,0,,,ok,integer,0,Int64,,empty_or_all_null_zero
+scalar,polars,native,reverse,ordinary,3,3,10,1,ok,integer,10,Int64 input; int scalar,,exact
+scalar,polars,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64 input; int scalar,,exact
+scalar,polars,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64 input; int scalar,,exact
+scalar,polars,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,Int64 input; int scalar,,exact
+scalar,polars,native,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,reverse,all_null,2,0,,,ok,integer,0,Int64 input; int scalar,,empty_or_all_null_zero
+scalar,polars,native,reverse,empty,0,0,,,ok,integer,0,Int64 input; int scalar,,empty_or_all_null_zero
+grouped,polars,native,reverse,ordinary,3,3,10,1,ok,integer,10,Int64,,exact
+grouped,polars,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,polars,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,polars,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64,,wrapped_int64
+grouped,polars,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64,,wrapped_int64
+grouped,polars,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64,,wrapped_int64
+grouped,polars,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,polars,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,Int64,,exact
+grouped,polars,native,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,polars,native,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,reverse,all_null,2,0,,,ok,integer,0,Int64,,empty_or_all_null_zero
+scalar,polars,native,ascending,ordinary,3,3,10,1,ok,integer,10,Int64 input; int scalar,,exact
+scalar,polars,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64 input; int scalar,,exact
+scalar,polars,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64 input; int scalar,,exact
+scalar,polars,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,Int64 input; int scalar,,exact
+scalar,polars,native,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,ascending,all_null,2,0,,,ok,integer,0,Int64 input; int scalar,,empty_or_all_null_zero
+scalar,polars,native,ascending,empty,0,0,,,ok,integer,0,Int64 input; int scalar,,empty_or_all_null_zero
+grouped,polars,native,ascending,ordinary,3,3,10,1,ok,integer,10,Int64,,exact
+grouped,polars,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,polars,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,polars,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64,,wrapped_int64
+grouped,polars,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64,,wrapped_int64
+grouped,polars,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64,,wrapped_int64
+grouped,polars,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,polars,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,Int64,,exact
+grouped,polars,native,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,polars,native,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,ascending,all_null,2,0,,,ok,integer,0,Int64,,empty_or_all_null_zero
+scalar,polars,native,descending,ordinary,3,3,10,1,ok,integer,10,Int64 input; int scalar,,exact
+scalar,polars,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64 input; int scalar,,exact
+scalar,polars,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64 input; int scalar,,exact
+scalar,polars,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,descending,cancel_wide,5,5,0,1,ok,integer,0,Int64 input; int scalar,,exact
+scalar,polars,native,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64 input; int scalar,,wrapped_int64
+scalar,polars,native,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64 input; int scalar,,exact
+scalar,polars,native,descending,all_null,2,0,,,ok,integer,0,Int64 input; int scalar,,empty_or_all_null_zero
+scalar,polars,native,descending,empty,0,0,,,ok,integer,0,Int64 input; int scalar,,empty_or_all_null_zero
+grouped,polars,native,descending,ordinary,3,3,10,1,ok,integer,10,Int64,,exact
+grouped,polars,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,polars,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,polars,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,Int64,,wrapped_int64
+grouped,polars,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,Int64,,wrapped_int64
+grouped,polars,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,Int64,,wrapped_int64
+grouped,polars,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int64,,exact
+grouped,polars,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,descending,cancel_wide,5,5,0,1,ok,integer,0,Int64,,exact
+grouped,polars,native,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,Int64,,wrapped_int64
+grouped,polars,native,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int64,,exact
+grouped,polars,native,descending,all_null,2,0,,,ok,integer,0,Int64,,empty_or_all_null_zero
+scalar,polars,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,supplied,all_null,2,0,,,ok,integer,0,Int128 input; int scalar,,empty_or_all_null_zero
+scalar,polars,explicit_wide,supplied,empty,0,0,,,ok,integer,0,Int128 input; int scalar,,empty_or_all_null_zero
+grouped,polars,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,Int128,,exact
+grouped,polars,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int128,,exact
+grouped,polars,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,Int128,,exact
+grouped,polars,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,Int128,,exact
+grouped,polars,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,Int128,,exact
+grouped,polars,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int128,,exact
+grouped,polars,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,Int128,,exact
+grouped,polars,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,supplied,all_null,2,0,,,ok,integer,0,Int128,,empty_or_all_null_zero
+scalar,polars,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,reverse,all_null,2,0,,,ok,integer,0,Int128 input; int scalar,,empty_or_all_null_zero
+scalar,polars,explicit_wide,reverse,empty,0,0,,,ok,integer,0,Int128 input; int scalar,,empty_or_all_null_zero
+grouped,polars,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,Int128,,exact
+grouped,polars,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int128,,exact
+grouped,polars,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,Int128,,exact
+grouped,polars,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,Int128,,exact
+grouped,polars,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,Int128,,exact
+grouped,polars,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int128,,exact
+grouped,polars,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,Int128,,exact
+grouped,polars,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,reverse,all_null,2,0,,,ok,integer,0,Int128,,empty_or_all_null_zero
+scalar,polars,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,ascending,all_null,2,0,,,ok,integer,0,Int128 input; int scalar,,empty_or_all_null_zero
+scalar,polars,explicit_wide,ascending,empty,0,0,,,ok,integer,0,Int128 input; int scalar,,empty_or_all_null_zero
+grouped,polars,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,Int128,,exact
+grouped,polars,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int128,,exact
+grouped,polars,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,Int128,,exact
+grouped,polars,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,Int128,,exact
+grouped,polars,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,Int128,,exact
+grouped,polars,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int128,,exact
+grouped,polars,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,Int128,,exact
+grouped,polars,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,ascending,all_null,2,0,,,ok,integer,0,Int128,,empty_or_all_null_zero
+scalar,polars,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128 input; int scalar,,exact
+scalar,polars,explicit_wide,descending,all_null,2,0,,,ok,integer,0,Int128 input; int scalar,,empty_or_all_null_zero
+scalar,polars,explicit_wide,descending,empty,0,0,,,ok,integer,0,Int128 input; int scalar,,empty_or_all_null_zero
+grouped,polars,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,Int128,,exact
+grouped,polars,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,Int128,,exact
+grouped,polars,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,Int128,,exact
+grouped,polars,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,Int128,,exact
+grouped,polars,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,Int128,,exact
+grouped,polars,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,Int128,,exact
+grouped,polars,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,Int128,,exact
+grouped,polars,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,Int128,,exact
+grouped,polars,explicit_wide,descending,all_null,2,0,,,ok,integer,0,Int128,,empty_or_all_null_zero
+scalar,duckdb,native,supplied,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,supplied,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,native,supplied,empty,0,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+grouped,duckdb,native,supplied,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,supplied,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,native,reverse,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,reverse,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,native,reverse,empty,0,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+grouped,duckdb,native,reverse,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,reverse,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,native,ascending,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,ascending,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,native,ascending,empty,0,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+grouped,duckdb,native,ascending,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,ascending,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,native,descending,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,native,descending,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,native,descending,empty,0,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+grouped,duckdb,native,descending,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,native,descending,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,supplied,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,explicit_wide,supplied,empty,0,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+grouped,duckdb,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,supplied,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,reverse,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,explicit_wide,reverse,empty,0,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+grouped,duckdb,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,reverse,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,ascending,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,explicit_wide,ascending,empty,0,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+grouped,duckdb,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,ascending,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+scalar,duckdb,explicit_wide,descending,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,duckdb,explicit_wide,descending,empty,0,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+grouped,duckdb,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,HUGEINT (description NUMBER),,exact
+grouped,duckdb,explicit_wide,descending,all_null,2,0,,,ok,null,,HUGEINT (description NUMBER),,empty_or_all_null_null
+scalar,pyarrow,native,supplied,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,pyarrow,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pyarrow,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pyarrow,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,pyarrow,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,pyarrow,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,pyarrow,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pyarrow,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,pyarrow,native,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pyarrow,native,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,supplied,all_null,2,0,,,ok,null,,int64,,empty_or_all_null_null
+scalar,pyarrow,native,supplied,empty,0,0,,,ok,null,,int64,,empty_or_all_null_null
+grouped,pyarrow,native,supplied,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+grouped,pyarrow,native,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+grouped,pyarrow,native,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+grouped,pyarrow,native,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+grouped,pyarrow,native,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+grouped,pyarrow,native,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+grouped,pyarrow,native,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+grouped,pyarrow,native,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,supplied,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+grouped,pyarrow,native,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+grouped,pyarrow,native,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,supplied,all_null,2,0,,,ok,null,,int64,,empty_or_all_null_null
+scalar,pyarrow,native,reverse,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,pyarrow,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pyarrow,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pyarrow,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,pyarrow,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,pyarrow,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,pyarrow,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pyarrow,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,pyarrow,native,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pyarrow,native,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,reverse,all_null,2,0,,,ok,null,,int64,,empty_or_all_null_null
+scalar,pyarrow,native,reverse,empty,0,0,,,ok,null,,int64,,empty_or_all_null_null
+grouped,pyarrow,native,reverse,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+grouped,pyarrow,native,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+grouped,pyarrow,native,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+grouped,pyarrow,native,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+grouped,pyarrow,native,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+grouped,pyarrow,native,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+grouped,pyarrow,native,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+grouped,pyarrow,native,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,reverse,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+grouped,pyarrow,native,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+grouped,pyarrow,native,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,reverse,all_null,2,0,,,ok,null,,int64,,empty_or_all_null_null
+scalar,pyarrow,native,ascending,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,pyarrow,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pyarrow,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pyarrow,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,pyarrow,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,pyarrow,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,pyarrow,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pyarrow,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,pyarrow,native,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pyarrow,native,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,ascending,all_null,2,0,,,ok,null,,int64,,empty_or_all_null_null
+scalar,pyarrow,native,ascending,empty,0,0,,,ok,null,,int64,,empty_or_all_null_null
+grouped,pyarrow,native,ascending,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+grouped,pyarrow,native,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+grouped,pyarrow,native,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+grouped,pyarrow,native,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+grouped,pyarrow,native,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+grouped,pyarrow,native,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+grouped,pyarrow,native,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+grouped,pyarrow,native,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,ascending,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+grouped,pyarrow,native,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+grouped,pyarrow,native,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,ascending,all_null,2,0,,,ok,null,,int64,,empty_or_all_null_null
+scalar,pyarrow,native,descending,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+scalar,pyarrow,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pyarrow,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pyarrow,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+scalar,pyarrow,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+scalar,pyarrow,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+scalar,pyarrow,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+scalar,pyarrow,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,descending,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+scalar,pyarrow,native,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+scalar,pyarrow,native,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+scalar,pyarrow,native,descending,all_null,2,0,,,ok,null,,int64,,empty_or_all_null_null
+scalar,pyarrow,native,descending,empty,0,0,,,ok,null,,int64,,empty_or_all_null_null
+grouped,pyarrow,native,descending,ordinary,3,3,10,1,ok,integer,10,int64,,exact
+grouped,pyarrow,native,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+grouped,pyarrow,native,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,descending,positive_over,2,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+grouped,pyarrow,native,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,9223372036854775807,int64,,wrapped_int64
+grouped,pyarrow,native,descending,double_positive,2,2,18446744073709551614,0,ok,integer,-2,int64,,wrapped_int64
+grouped,pyarrow,native,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,0,int64,,wrapped_int64
+grouped,pyarrow,native,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,int64,,exact
+grouped,pyarrow,native,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,descending,cancel_wide,5,5,0,1,ok,integer,0,int64,,exact
+grouped,pyarrow,native,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,-9223372036854775808,int64,,wrapped_int64
+grouped,pyarrow,native,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,int64,,exact
+grouped,pyarrow,native,descending,all_null,2,0,,,ok,null,,int64,,empty_or_all_null_null
+scalar,pyarrow,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,supplied,all_null,2,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+scalar,pyarrow,explicit_wide,supplied,empty,0,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+grouped,pyarrow,explicit_wide,supplied,ordinary,3,3,10,1,ok,integer,10,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,cancel_wide,5,5,0,1,ok,integer,0,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,supplied,all_null,2,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+scalar,pyarrow,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,reverse,all_null,2,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+scalar,pyarrow,explicit_wide,reverse,empty,0,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+grouped,pyarrow,explicit_wide,reverse,ordinary,3,3,10,1,ok,integer,10,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,cancel_wide,5,5,0,1,ok,integer,0,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,reverse,all_null,2,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+scalar,pyarrow,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,ascending,all_null,2,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+scalar,pyarrow,explicit_wide,ascending,empty,0,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+grouped,pyarrow,explicit_wide,ascending,ordinary,3,3,10,1,ok,integer,10,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,cancel_wide,5,5,0,1,ok,integer,0,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,ascending,all_null,2,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+scalar,pyarrow,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+scalar,pyarrow,explicit_wide,descending,all_null,2,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+scalar,pyarrow,explicit_wide,descending,empty,0,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null
+grouped,pyarrow,explicit_wide,descending,ordinary,3,3,10,1,ok,integer,10,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,max_exact,1,1,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,min_exact,1,1,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,positive_over,2,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,negative_over,2,2,-9223372036854775809,0,ok,integer,-9223372036854775809,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,double_positive,2,2,18446744073709551614,0,ok,integer,18446744073709551614,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,double_negative,2,2,-18446744073709551616,0,ok,integer,-18446744073709551616,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,cancel_positive,3,3,9223372036854775807,1,ok,integer,9223372036854775807,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,cancel_negative,3,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,cancel_wide,5,5,0,1,ok,integer,0,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,mixed_null,3,2,9223372036854775808,0,ok,integer,9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,null_cancel,4,3,-9223372036854775808,1,ok,integer,-9223372036854775808,"decimal128(38, 0)",,exact
+grouped,pyarrow,explicit_wide,descending,all_null,2,0,,,ok,null,,"decimal128(38, 0)",,empty_or_all_null_null

@@ -91,3 +91,7 @@ For a data pipeline containing identifier columns, define types at ingestion, pr
 ### Follow-up: variance translation and order sensitivity
 
 [Variance offset conformance](variance-offset-conformance/README.md) verifies 8,640 actual engine calculations against an exact represented-input rational oracle. On the frozen synthetic stress fixtures, known-offset exact centering eliminated all threshold exceedances. Six tests and independent Mac audit passed with minor platform-dependent raw threshold differences documented. This is version-specific numerical evidence, not a general engine ranking or production recommendation.
+
+### Follow-up: signed integer reduction overflow
+
+[Signed-int64 aggregate conformance](signed-sum-overflow/README.md) checks 976 scalar/grouped synthetic cases across the five pinned engines. Native numeric checks returned 288 exact and 136 signed modular results; explicit widening returned 424/424 exact. Empty/all-null conventions and NumPy-null non-applicable cases are separate. Eight tests, an independent Decimal/modular oracle and byte-identical cloud replay passed. Version-specific documented/observed numerical behavior; no new defect or performance claim.
