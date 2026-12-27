@@ -59,6 +59,21 @@ All 41 applicable typed operations passed. The separate Parquet interoperability
 
 **Finding 2: lossy conversion can change entity identity without an exception.** Converting eight distinct near-boundary integer values to NumPy float64 reduced their distinct count to six. Specifically, 9007199254740992 and 9007199254740993 became the same binary64 value; the analogous negative pair also collapsed. One additional value rounded upward. In the separate pandas default CSV inference control, the column became float64, and the same eight distinct non-null values became six. A later deduplication can therefore silently conflate identifiers. This was expected documented numeric representation and dtype inference behavior, not a discovered library bug. The positive controls for explicit integer dtypes and file schemas passed.
 
+### Verify the saved report offline
+
+The original fixed signed-int64 report can also be checked without installing any of the five data-engine libraries, running the engine matrix, or rewriting the report files:
+
+```sh
+python3 -S verify_saved_results.py
+python3 -S -m unittest -v test_verify_saved_results.py
+```
+
+This read-only checker independently transcribes the fixed fixture and reconstructs the sorted values, deduplicated values, row counts by group, and exact integer/null sequences using Python integer arithmetic. It verifies all 48 unique typed operation keys (41 applicable passes and seven documented NumPy exclusions), 18 unique Parquet writer/reader keys, recorded dtypes/statuses and storage type, and all 66 rows across both CSV summaries against the JSON. A separate integer-only ties-to-even calculation checks the original binary64 negative control, including each rounded value and the eight-to-six distinct-count change, plus the saved pandas default-CSV inference control. The DuckDB 1.3.2 cross-reader cursor descriptor `NUMBER` is checked as recorded, separately from the required `int64` Parquet field. Fixed engine version metadata is checked; other platform labels need only be present. Fourteen tests include report-copy consistency failures, and the verifier works with Python site-packages disabled. Use `--results /path/to/copy` to check a separate original-format report directory.
+
+This is a consistency check of **recorded evidence**, not authentication of how it was generated or inspection of the original temporary Parquet files. It covers only the original signed64 matrix and its controls, not later extensions, different engine versions, or a new engine run. The existing frozen results are unchanged.
+
+Independent Apple silicon check (27 December 2026): the standard-library checker and all 14 offline controls passed on the original archived report; the seven existing pinned-engine tests also passed separately. All three saved result file hashes remain unchanged.
+
 ### Evidence
 
 - `results/results.json`: versions, fixtures, individual expected and actual sequences, type metadata, statuses, interoperability comparisons, and float negative control.
