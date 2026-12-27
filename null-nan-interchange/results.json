@@ -1,0 +1,9170 @@
+{
+  "protocol_sha256": "0caf853bfb46e2e9009872c769b4008877c97c6aa3a8c761e825c6463c60ca2e",
+  "records": [
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> null": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> nan": 2
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "nan"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "nan"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> null": 4
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "null"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "null"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> null": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> nan": 2
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "nan"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "nan"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> null": 4
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "null"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "null"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> null": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> nan": 2
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "nan"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "nan"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> null": 4
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "null"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "null"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "mixed",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1,
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 3,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        },
+        {
+          "id": 6,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 7,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 8,
+          "state": "null"
+        },
+        {
+          "id": 9,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> null": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> nan": 2
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "nan"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "nan"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> null": 4
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "null"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "null"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> null": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> nan": 2
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "nan"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "nan"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> null": 4
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "null"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "null"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> null": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> nan": 2
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "nan"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "nan"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> null": 4
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "null"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "null"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "first_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "fixture": "all_missing",
+      "read_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "rewrite_transitions": {
+        "nan -> nan": 2,
+        "null -> null": 2
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "null"
+        },
+        {
+          "id": 1,
+          "state": "nan"
+        },
+        {
+          "id": 2,
+          "state": "null"
+        },
+        {
+          "id": 3,
+          "state": "nan"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "pandas-arrow"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> 0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "polars"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "arrow",
+      "reader_dtype": "double",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "pandas-arrow",
+      "reader_dtype": "double[pyarrow]",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "pandas-numpy",
+      "reader_dtype": "float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "polars",
+      "reader_dtype": "Float64",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "duckdb"
+    },
+    {
+      "end_to_end_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "first_arrow_type": "double",
+      "first_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "first_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 1,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x0.0p+0 -> -0x0.0p+0": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "fixture": "finite_control",
+      "read_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "reader": "duckdb",
+      "reader_dtype": "DOUBLE",
+      "reader_memory": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "rewrite_transitions": {
+        "+inf -> +inf": 1,
+        "-0x0.0p+0 -> -0x0.0p+0": 2,
+        "-0x1.c000000000000p+1 -> -0x1.c000000000000p+1": 1,
+        "-inf -> -inf": 1,
+        "0x1.4000000000000p+0 -> 0x1.4000000000000p+0": 1
+      },
+      "second_arrow_type": "double",
+      "second_file": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "source": [
+        {
+          "id": 0,
+          "state": "-0x0.0p+0"
+        },
+        {
+          "id": 1,
+          "state": "0x0.0p+0"
+        },
+        {
+          "id": 2,
+          "state": "0x1.4000000000000p+0"
+        },
+        {
+          "id": 3,
+          "state": "-0x1.c000000000000p+1"
+        },
+        {
+          "id": 4,
+          "state": "+inf"
+        },
+        {
+          "id": 5,
+          "state": "-inf"
+        }
+      ],
+      "writer": "duckdb"
+    }
+  ],
+  "summary": {
+    "arrow": {
+      "cases": 12,
+      "end_to_end_exact_cases": 10,
+      "end_to_end_exact_rows": 78,
+      "first_exact_cases": 10,
+      "first_exact_rows": 78,
+      "memory_exact_cases": 12,
+      "memory_exact_rows": 80,
+      "rewrite_exact_cases": 12,
+      "rewrite_exact_rows": 80,
+      "rows": 80
+    },
+    "duckdb": {
+      "cases": 12,
+      "end_to_end_exact_cases": 4,
+      "end_to_end_exact_rows": 72,
+      "first_exact_cases": 10,
+      "first_exact_rows": 78,
+      "memory_exact_cases": 12,
+      "memory_exact_rows": 80,
+      "rewrite_exact_cases": 6,
+      "rewrite_exact_rows": 74,
+      "rows": 80
+    },
+    "pandas-arrow": {
+      "cases": 12,
+      "end_to_end_exact_cases": 10,
+      "end_to_end_exact_rows": 78,
+      "first_exact_cases": 10,
+      "first_exact_rows": 78,
+      "memory_exact_cases": 12,
+      "memory_exact_rows": 80,
+      "rewrite_exact_cases": 12,
+      "rewrite_exact_rows": 80,
+      "rows": 80
+    },
+    "pandas-numpy": {
+      "cases": 12,
+      "end_to_end_exact_cases": 5,
+      "end_to_end_exact_rows": 66,
+      "first_exact_cases": 10,
+      "first_exact_rows": 78,
+      "memory_exact_cases": 6,
+      "memory_exact_rows": 68,
+      "rewrite_exact_cases": 6,
+      "rewrite_exact_rows": 56,
+      "rows": 80
+    },
+    "polars": {
+      "cases": 12,
+      "end_to_end_exact_cases": 10,
+      "end_to_end_exact_rows": 78,
+      "first_exact_cases": 10,
+      "first_exact_rows": 78,
+      "memory_exact_cases": 12,
+      "memory_exact_rows": 80,
+      "rewrite_exact_cases": 12,
+      "rewrite_exact_rows": 80,
+      "rows": 80
+    }
+  },
+  "versions": {
+    "arrow": "19.0.1",
+    "duckdb": "1.3.2",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "platform": "x86_64",
+    "polars": "1.31.0",
+    "python": "3.12.16"
+  }
+}
