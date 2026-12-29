@@ -110,3 +110,7 @@ For a data pipeline containing identifier columns, define types at ingestion, pr
 ### Follow-up: signed integer reduction overflow
 
 [Signed-int64 aggregate conformance](signed-sum-overflow/README.md) checks 976 scalar/grouped synthetic cases across the five pinned engines. Native numeric checks returned 288 exact and 136 signed modular results; explicit widening returned 424/424 exact. Empty/all-null conventions and NumPy-null non-applicable cases are separate. Eight tests, an independent Decimal/modular oracle and byte-identical cloud replay passed. Version-specific documented/observed numerical behavior; no new defect or performance claim.
+
+### Follow-up: exact integer quantile output
+
+[Quantile boundary conformance](quantile-integer-boundary/README.md) compares 1,950 native quantile and direct-rank calls. All 300 directly selected integer order statistics were exact; 435 nonexact quantile outputs matched nearest binary64, including 23 returned as integers. Eight tests and independent exact audits passed; a Mac arm64 replay differed in twelve pandas nullable-int64 linear quantiles near int64 maximum. Fixed synthetic cases, pinned versions only.
